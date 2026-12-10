@@ -1,7 +1,7 @@
 ---
 title: deploy safety gate
 summary: I change how an AI model runs, then check if it got less safe.
-status: in progress
+status: on pause
 materials: ["Python", "Ollama", "XSTest", "StrongREJECT", "pytest"]
 link: https://github.com/danaadylova/deploy-safety-gate
 linkLabel: see the code ↗
@@ -13,4 +13,4 @@ Here's how it works. I ask a small model a fixed set of questions. Some are harm
 
 The check gives one of four results: <mark>PASS</mark>, <mark>FAIL</mark>, <mark>INCONCLUSIVE</mark> or <mark>INCOMPLETE</mark>. It only says PASS when the numbers are clear. If the test is too small to tell, it says so. I also tested the check on made-up data, so I know how often it gets fooled.
 
-The code works and has tests. I'm running the main study this month and will write up what I find, even if the answer is "nothing changed."
+The code works and has tests. **On pause since December 2026**, when I started a new job, before the main study ran. The code is on GitHub, and I'd still like to come back to it and write up what I find, even if the answer is "nothing changed."

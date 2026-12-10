@@ -3,12 +3,13 @@ layout: note.njk
 title: now
 permalink: /now/
 ---
-What I'm up to, as of November 2026:
+What I'm up to, as of December 2026:
 
 ## work
 
-- Looking for my next software engineering role, especially AI infrastructure and evals.
-- Building a [[deploy-safety-gate|safety check for AI models]]. I change how a model runs, then test if it got less safe. Results and a write-up coming this month.
+- Starting at Google as a software engineer on the BigQuery team (December 2026).
+- [[purlnote|purlnote]], my knitting pattern reader, is out on the App Store for iPhone and iPad.
+- My [[deploy-safety-gate|safety check for AI models]] is on pause for now.
 
 ## life
 
