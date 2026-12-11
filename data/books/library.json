@@ -1,7 +1,8 @@
 {
   "about": "The /books library. Built daily from Goodreads' shelf widget (lib/books/library.js). Fix a date by editing readAt (DNF: addedAt); dateSource first-seen marks dates the build guessed.",
-  "checkedAt": "2026-12-09T00:04:09.521Z",
+  "checkedAt": "2026-12-11T17:42:42.520Z",
   "reading": [
+    {"id":"246254448","title":"The Haunted Librarian","series":null,"seriesNumber":null,"author":"Auralee Wallace","rating":0,"pages":null,"published":null,"isbn":null,"readAt":null,"addedAt":"2026-12-11T20:00:00.000Z","shelves":["currently-reading"],"covers":["https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1772723049l/246254448.jpg","https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1772723049l/246254448._SX318_.jpg","https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1772723049l/246254448._SY75_.jpg"],"url":"https://www.goodreads.com/book/show/246254448","dnf":false,"dateSource":"first-seen"},
     {"id":"91478","title":"Summer Knight","series":"The Dresden Files","seriesNumber":"4","author":"Jim Butcher","rating":0,"pages":null,"published":null,"isbn":null,"readAt":null,"addedAt":"2026-12-08T20:00:00.000Z","shelves":["currently-reading"],"covers":["https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1661018511l/91478.jpg","https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1661018511l/91478._SX318_.jpg","https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1661018511l/91478._SY75_.jpg"],"url":"https://www.goodreads.com/book/show/91478","dnf":false,"dateSource":"first-seen"}
   ],
   "books": [
