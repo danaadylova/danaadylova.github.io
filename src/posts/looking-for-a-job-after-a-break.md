@@ -30,24 +30,22 @@ The short version of the process:
 
 I spent all of June on coding prep before applying anywhere, and honestly the prep never stopped. Give coding at least a month before your first interview. Behavioral and system design rounds come later in the process, so you can work on those once applications are out (at least a week each).
 
-**Coding interviews come in three flavors now.** Most companies still ask classic algorithm questions in a bare online editor, no AI allowed. Some give you something close to a real IDE and a practical task: find a bug, or add a small feature across a few files. And a few already run **AI-assisted interviews**, where you solve the problem with their AI tool. I expect a lot more companies to move to this, so get comfortable with it now. It sounds easier than it is:
+Coding interviews come in three flavors now. Most companies still ask classic algorithm questions in a bare online editor, no AI allowed. Some give you something close to a real IDE and a practical task: find a bug, or add a small feature across a few files. And a few already run AI-assisted interviews, where you solve the problem with their AI tool. I expect a lot more companies to move to this, so get comfortable with it now. It sounds easier than it is:
 
 - You use *their* AI, not yours, and it may be weaker than what you're used to. Practice with a small model too: [Ollama](https://ollama.com/) runs one on your own laptop.
 - Prompting is part of the test. They watch whether you can steer the AI to a correct answer.
 - You have to understand every line it writes, because they will ask.
 - Readable code still wins. Don't let it dump hundreds of lines on you.
 
-You also don't need a paid LeetCode plan if you already pay for a good AI. Ask it for the classic problems to brush up on; the set companies ask is mostly the same.
+You also don't need a paid LeetCode plan if you already pay for an AI subscription / credits. Ask it for the classic problems to brush up on; the set companies ask is mostly the same.
 
 **Behavioral** is the easiest to prepare, if you do the groundwork. Write an *extended* resume with everything you've done, not just the highlights: mentoring, conflicts, hard calls, design choices. If you kept work notes, an AI can dig through them and find things you forgot (and if you don't keep notes, start now, outside your employer's tools). Then prepare about 20 core answers. Almost every question is a variation of one of them.
 
 **System design** came in two kinds for me: "design a well-known system" (look up the company's reported questions, I used [Lodely](https://lodely.com/)), and "walk me through a system you built". For the second one, pick a feature with a big enough scope, and make sure you're actually allowed to talk about it.
 
-After every interview, write down what went well and what didn't, and reread it before the next one.
-
 ## the first interview is the hardest part
 
-Getting a company to talk to you at all is the real filter. About 1 in 5 of my applications got past the resume stage, and about half never got any answer. Once I was in a process, I usually moved forward.
+Getting a real person from a company to talk to you at all is the real filter. About 1 in 5 of my applications got past the resume stage, and about half never got any answer. Once I was in a process, I usually moved forward.
 
 <figure class="chart" aria-label="Funnel: 63 applications, 13 past the resume, 4 final rounds, 1 offer">
 <p class="chart-title">about 1 in 63 applications became an offer</p>
@@ -67,11 +65,11 @@ So most of the effort should go into the resume. Update it with your latest work
 
 **Cold applications got me most of my interviews.** I checked LinkedIn Jobs about once a week and applied in batches of 5 to 11 roles. I filled in the forms by hand (recruiters are screening out applications that look AI-written) and, wherever there was a box for it, wrote a few sentences of my own about why I wanted the job.
 
-**An old recruiter got me the offer.** In August I searched my Gmail for every recruiter who had ever reached out and emailed about 13 of them. Most didn't reply. One did, and that was the one that mattered. So always reply kindly to recruiters, even when you're not looking. Friends at tech companies are the other half: find the roles that fit you first, ask if they'd refer you, then send them the exact links so they don't have to search.
+**Previous contacts.** In August I searched my Gmail for every recruiter who had ever reached out and emailed about 13 of them. Most didn't reply. One did, and that was the one that mattered. So always reply kindly to recruiters, even when you're not looking.
 
 ## say yes early, and build things
 
-At the start, interview for jobs that aren't a perfect fit. You might like them, and every interview makes talking about your own work easier. After a few, I could hear the difference in my own answers, and so could the interviewers.
+At the start, interview for jobs that aren't a perfect fit. You might like them, and every interview makes talking about your own work easier - especially if you are, like me, unsure in your communication skills. After a few, I could hear the difference in my own answers, and so could the interviewers.
 
 If you're still not hearing back, build proof. Make a project in the area you want to work in, put it on GitHub, and get a personal website on your own domain. Build it with AI tools, but use real engineering habits (a short design doc first), so you have a story to tell and not just a demo. This website and [[unraveled-makes|unraveled makes]] are mine.
 
