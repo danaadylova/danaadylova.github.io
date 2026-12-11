@@ -1,7 +1,7 @@
 ---
-title: know me in books
+title: get to know me in books
 date: 2026-09-29
-topic: books
+topics: [books]
 templateEngineOverride: njk,md
 ---
 These are some of my most favorite series and books - some of them I reread every couple of years.
