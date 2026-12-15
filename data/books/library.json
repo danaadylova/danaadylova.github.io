@@ -1,7 +1,8 @@
 {
   "about": "The /books library. Built daily from Goodreads' shelf widget (lib/books/library.js). Fix a date by editing readAt (DNF: addedAt); dateSource first-seen marks dates the build guessed.",
-  "checkedAt": "2026-12-14T04:22:44.498Z",
+  "checkedAt": "2026-12-15T10:47:35.594Z",
   "reading": [
+    {"id":"91479","title":"Death Masks","series":"The Dresden Files","seriesNumber":"5","author":"Jim Butcher","rating":0,"pages":null,"published":null,"isbn":null,"readAt":null,"addedAt":"2026-12-15T20:00:00.000Z","shelves":["currently-reading"],"covers":["https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1661016943l/91479.jpg","https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1661016943l/91479._SX318_.jpg","https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1661016943l/91479._SY75_.jpg"],"url":"https://www.goodreads.com/book/show/91479","dnf":false,"dateSource":"first-seen"},
     {"id":"246254448","title":"The Haunted Librarian","series":null,"seriesNumber":null,"author":"Auralee Wallace","rating":0,"pages":null,"published":null,"isbn":null,"readAt":null,"addedAt":"2026-12-11T20:00:00.000Z","shelves":["currently-reading"],"covers":["https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1772723049l/246254448.jpg","https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1772723049l/246254448._SX318_.jpg","https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1772723049l/246254448._SY75_.jpg"],"url":"https://www.goodreads.com/book/show/246254448","dnf":false,"dateSource":"first-seen"}
   ],
   "books": [
