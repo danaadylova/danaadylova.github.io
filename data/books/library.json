@@ -1,7 +1,8 @@
 {
   "about": "The /books library. Built daily from Goodreads' shelf widget (lib/books/library.js). Fix a date by editing readAt (DNF: addedAt); dateSource first-seen marks dates the build guessed.",
-  "checkedAt": "2026-12-21T21:39:29.132Z",
+  "checkedAt": "2026-12-23T19:35:01.768Z",
   "reading": [
+    {"id":"99383","title":"Blood Rites","series":"The Dresden Files","seriesNumber":"6","author":"Jim Butcher","rating":0,"pages":null,"published":null,"isbn":null,"readAt":null,"addedAt":"2026-12-23T20:00:00.000Z","shelves":["currently-reading"],"covers":["https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1661018414l/99383.jpg","https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1661018414l/99383._SX318_.jpg","https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1661018414l/99383._SY75_.jpg"],"url":"https://www.goodreads.com/book/show/99383","dnf":false,"dateSource":"first-seen"},
     {"id":"246254448","title":"The Haunted Librarian","series":null,"seriesNumber":null,"author":"Auralee Wallace","rating":0,"pages":null,"published":null,"isbn":null,"readAt":null,"addedAt":"2026-12-11T20:00:00.000Z","shelves":["currently-reading"],"covers":["https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1772723049l/246254448.jpg","https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1772723049l/246254448._SX318_.jpg","https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1772723049l/246254448._SY75_.jpg"],"url":"https://www.goodreads.com/book/show/246254448","dnf":false,"dateSource":"first-seen"}
   ],
   "books": [
