@@ -2,17 +2,11 @@
    A big serif title with the line-drawn camera beside it, then photos on a 12-column grid with a side note,
    a pull quote and numbered captions. Colors are garden.css tokens only, so retro and evening mode just work. */
 
-html.page-essay body { max-width: 74rem; }
-
-/* The site's dot grid shows above the title and again after the sign-off; the camera and the photos sit on
-   plain paper, like a printed spread. The paper is a full-width band behind .essay-paper (a border-image
-   outset, which paints edge to edge without making the page scroll sideways) that fades in and out over
-   its padding, so the dots thin out instead of stopping at a line. */
+/* photos sit straight on the velvet */
 .essay-paper {
   --fade: 4.5rem;
   padding-block: var(--fade);
   margin-bottom: calc(-1 * var(--fade));   /* the bottom fade sits in the gap above the older/newer links */
-  border-image: linear-gradient(to bottom, transparent, var(--paper) var(--fade), var(--paper) calc(100% - var(--fade)), transparent) fill 0 / 0 / 0 100vw;
 }
 
 /* ── the head: title on the left, the camera on the right ── */
@@ -29,7 +23,7 @@ html.page-essay body { max-width: 74rem; }
    beside it doesn't resize while the title types out */
 .essay-page h1[data-typed].typing::after { position: absolute; }   /* the typing cursor takes no room either */
 .essay-page h1::before { content: attr(data-full); display: block; height: 0; overflow: hidden; visibility: hidden; }
-.essay-sub { font-family: var(--serif); font-style: italic; font-size: 1.25rem; line-height: 1.35; color: var(--body); margin: 0; }
+.essay-sub { font-family: var(--serif); font-size: 1.25rem; line-height: 1.35; color: var(--body); margin: 0; }
 .cam-stage { width: 100%; aspect-ratio: 16 / 10; }
 .cam-stage canvas { display: block; width: 100% !important; height: 100% !important; touch-action: manipulation; -webkit-tap-highlight-color: transparent;
   /* the hatched shadows fade out instead of stopping at the edge */
@@ -63,7 +57,7 @@ html:not(.js) .essay-cam { display: none; }
 .cap-title { color: var(--ink); }
 .cap-meta { color: var(--muted); }
 .cap-meta::before { content: " · "; white-space: pre; }
-.cap-note { display: block; font-family: var(--serif); font-size: 1rem; line-height: 1.45; color: var(--body); margin-top: 0.15rem; }
+.cap-note { display: block; font-style: normal; font-family: var(--serif); font-size: 1rem; line-height: 1.45; color: var(--body); margin-top: 0.15rem; }
 @media (max-width: 759px) { .frame.tall { width: 86%; justify-self: center; } }
 
 /* a photo develops the first time it comes into view: from a pale, warm print to full color */
@@ -83,6 +77,6 @@ html:not(.js) .essay-cam { display: none; }
 .pull p { margin: 0; }
 .pull::after { content: ""; display: block; width: 2.5rem; border-top: 1px solid var(--muted); margin-top: 1.1rem; }
 .sign-off { text-align: center; }
-.sign-off .aside-sig { font-family: var(--serif); font-style: italic; font-size: 1.3rem; color: var(--ink); }
+.sign-off .aside-sig { font-family: var(--serif); font-size: 1.3rem; color: var(--ink); }
 
 .essay-page .post-nav { margin-top: 5rem; }

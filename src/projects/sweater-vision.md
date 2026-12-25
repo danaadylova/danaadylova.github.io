@@ -5,7 +5,9 @@ status: live
 materials: ["PyTorch", "CLIP", "Hugging Face", "patience"]
 link: https://unraveled.danaadylova.com/#photo
 linkLabel: try it with a photo ↗
-order: 3
+order: 1
+swatch: swatch-sweater
+swatchAlt: a knitted chart of a cream sweater
 ---
 You see a sweater — in a shop, on a stranger, in a movie — and you want to knit it. Reverse-engineering the pattern by eye is a dark art. sweater vision is my attempt to teach a model that art: photo in, likely patterns out.
 

@@ -49,5 +49,6 @@
   .timeline .tl-row { grid-template-columns: 6.5rem 1fr; }
   .funnel { grid-template-columns: 6.5rem 1fr; }
   .funnel dt, .tl-label { font-size: 0.8rem; }
+  .tl-month:nth-child(even) { display: none; }   /* every other month, so they don't run together */
 }
 @media (prefers-reduced-motion: reduce) { .funnel .bar { animation: none; } }

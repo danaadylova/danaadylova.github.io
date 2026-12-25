@@ -5,16 +5,21 @@ permalink: /projects/
 tags: []
 eleventyExcludeFromCollections: true
 ---
-<h1 data-typed>projects</h1>
-<p>Things I make.</p>
+<header class="page-head"><div class="stars-4 sky" aria-hidden="true"></div><h1 data-typed>projects</h1>
+<p class="lede">Things I make.</p></header>
+{#- each project is a knitted swatch: front matter `swatch` (a file in src/img/theme/, without extension) + `swatchAlt` -#}
+<div class="swatches">
 {% for project in collections.project | sort(false, false, "data.order") %}
 {% set badge = project.data.status.split(" (")[0] if project.data.status else "" %}
-<div class="card project-card">
-  <h2><a class="wikilink" href="{{ project.url }}">{{ project.data.title }}</a>{% if badge %} <span class="status-tag{% if badge == 'live' %} live{% elif badge == 'in progress' %} wip{% endif %}"><span class="status-label">status:</span> {% if badge == "live" %}● {% endif %}{{ badge }}</span>{% endif %}</h2>
+<article class="swatch">
+  {% if project.data.swatch %}<img class="swatch-img" src="/img/theme/{{ project.data.swatch }}.webp" width="680" height="448" alt="{{ project.data.swatchAlt or '' }}">{% else %}<div class="swatch-img yarn" aria-hidden="true"></div>{% endif %}
+  {% if badge %}<p class="swatch-status{% if badge == 'live' %} live{% endif %}"><span aria-hidden="true">{% if badge == 'live' %}●{% else %}○{% endif %}</span> {{ badge }}</p>{% endif %}
+  <h2><a href="{{ project.url }}">{{ project.data.title | noEmoji }}</a></h2>
   <p>{{ project.data.summary }}</p>
   <div class="project-links">
-    {% if project.data.link %}<a class="open-btn" href="{{ project.data.link }}">{{ project.data.linkLabel or "open ↗" }}</a>{% else %}<span class="not-yet">not online yet</span>{% endif %}
+    {% if project.data.link %}<a class="wikilink gold" href="{{ project.data.link }}">{{ project.data.linkLabel or "open ↗" }}</a>{% else %}<span class="not-yet">not online yet</span>{% endif %}
     {% if project.data.post %}<a class="wikilink" href="{{ project.data.post }}">read the blog post</a>{% else %}<a class="wikilink" href="{{ project.url }}">read about it</a>{% endif %}
   </div>
-</div>
+</article>
 {% endfor %}
+</div>

@@ -2,83 +2,40 @@
 /* Direction: "warm, precise reading room".
    Cozy comes from material + light (recessed shelves, lamp glow, grain, evening mode).
    Contemporary comes from restraint (one display serif, one accent, soft tinted depth, generous space). */
-html.page-books {
-  color-scheme: light;
-  --paper: #fbfaf4;
-  --dot: #e6e0cd;
-  --wall: #f3eddf;
-  --wall-edge: rgba(120,95,60,.10);
-  --wall-shade: rgba(94,70,40,.20);
-  --plank: #eadfc6;
-  --plank-lip: #fffaf0;
-  --ink: #2b211a;
-  --body: #3d3527;
-  --muted: #86765a;
-  --line: #e7ddc7;
-  --terra: #a9603a;
-  --terra-ink: #8f4a28;
-  --teal: #0f6e56;
-  --brass: #9c7336;
-  --sheet: #fffdf8;
-  --sheet-2: #f6f0e2;
-  --field: #fffdf8;
-  --glow: rgba(255,208,140,.42);
-  --dusk: rgba(22,16,12,.80);
-  --spot: rgba(255,222,165,.20);
+html.page-books {   /* the shelves stand on inky blue velvet (velvet.css); the reading panel is parchment, below */
+  --wall-shade: rgba(0,0,0,.45);
+  --muted: #d5d3bd;
+  --line: rgba(233,200,119,.45);
+  --terra-ink: #e9c877;
+  --brass: #e9c877;
+  --sheet: #14212b;
+  --sheet-2: rgba(8,16,22,.45);
+  --field: #14212b;
+  --glow: rgba(255,208,140,.13);
+  --dusk: rgba(8,14,19,.86);
+  --spot: rgba(255,222,165,.16);
   --clay: #ece2cd;
   --glaze: #b5653c;
   --glaze-hi: #d98c5e;
   --tea: #4a2c17;
-  --steam-rgb: 168,152,126;
-  --steam-a: .075;
-  --label-bg: #2b211a;
-  --label-ink: #fbfaf4;
-  --label-dim: #cdbf9f;
-  --sheet-shadow: 0 1px 0 rgba(120,95,60,.08), 0 30px 70px -30px rgba(43,33,26,.55);
-  --grain-o: .30;
-  --mono: 'Space Mono', ui-monospace, Menlo, monospace;
-  --sans: 'Inter', system-ui, -apple-system, sans-serif;
-  --display: 'IM Fell English', 'Iowan Old Style', Georgia, serif;
+  --steam-rgb: 238,230,216;
+  --steam-a: .12;
+  --label-bg: #e4d4b0;
+  --label-ink: #2c1a14;
+  --label-dim: #6a503a;
+  --sheet-shadow: 0 30px 70px -30px rgba(0,0,0,.9);
+  --grain-o: 0;
+  --display: var(--serif);
   --hand: 'Caveat', 'Segoe Print', cursive;
   --foil: linear-gradient(135deg, #7d5f28 0%, #ecd493 42%, #b3874a 58%, #6f521f 100%);
   --slow: 1;
 }
-@media (prefers-color-scheme: dark) {
-  html.page-books {
-  color-scheme: dark;
-  --paper: #0e0d0c;
-  --dot: #1c1a18;
-  --wall: #161413;
-  --wall-edge: rgba(255,235,200,.05);
-  --wall-shade: rgba(0,0,0,.65);
-  --plank: #2a2623;
-  --plank-lip: #48413b;
-  --ink: #f0e9dd;
-  --body: #d7d0c4;
-  --muted: #9a9187;
-  --line: #2b2825;
-  --terra: #df8f62;
-  --terra-ink: #e8a57e;
-  --teal: #6cc4a4;
-  --brass: #d8b46e;
-  --sheet: #171514;
-  --sheet-2: #211e1c;
-  --field: #121110;
-  --glow: rgba(255,186,105,.17);
-  --dusk: rgba(0,0,0,.88);
-  --spot: rgba(255,196,120,.11);
-  --label-bg: #f0e9dd;
-  --label-ink: #1a1816;
-  --label-dim: #6f675c;
-  --sheet-shadow: 0 1px 0 rgba(255,235,200,.05), 0 30px 70px -30px rgba(0,0,0,.9);
-  --grain-o: .45;
-  --clay: #cfc3aa;
-  --glaze: #a4552f;
-  --glaze-hi: #c97a4d;
-  --tea: #2e1a0d;
-  --steam-rgb: 238,230,216;
-  --steam-a: .12;
-}
+@media screen {
+  html.page-books:not(.retro) .panel {   /* its other colors come from .paper's tokens in velvet.css */
+    --sheet: #eadcba; --sheet-2: #dcc99f; --field: #f3e9d0; --line: #c4ad80; --terra-ink: #8a3517; --brass: #8a5a14;
+  }
+  html.page-books:not(.retro) .room { background: none; box-shadow: none; padding-inline: 18px; border-radius: 0; }
+  html.page-books:not(.retro) .plank { --yarn: #a8743f; height: 28px; box-shadow: 0 14px 18px rgba(0,0,0,.4); background-image: url(/img/theme/knit.png); background-size: 9px 7px; background-color: var(--yarn); }
 }
 /* retro mode (garden.js) uses the same evening shelves, under its lamp-lit backdrop; screen only */
 @media screen {
@@ -189,10 +146,6 @@ html:not(.js) .tools, html:not(.js) .jump { display: none; }
   transition: opacity 500ms ease;
 }
 .room.lit::before { opacity: 1; }
-@media (prefers-color-scheme: dark) {
-  .room::before { opacity: .55; }
-  .room.lit::before { opacity: 1; }
-}
 .shelf { position: relative; z-index: 1; }
 .row { list-style: none; margin: 0; padding: 0; display: flex; align-items: flex-end; gap: 3px; height: 204px; }
 .plank {
@@ -238,7 +191,7 @@ html:not(.js) .tools, html:not(.js) .jump { display: none; }
 }
 .sa { writing-mode: vertical-rl; white-space: nowrap; overflow: hidden; max-height: 36px; line-height: 1; opacity: .82; }
 .sf-serif .st { font-family: var(--display); font-size: 14px; letter-spacing: .01em; }
-.sf-serif .sa { font-family: var(--display); font-style: italic; font-size: 11px; }
+.sf-serif .sa { font-family: var(--display); font-size: 11px; }
 .sf-mono .st { font-family: var(--mono); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; }
 .sf-mono .sa { font-family: var(--mono); font-size: 8.5px; text-transform: uppercase; }
 .sf-grot .st { font-family: var(--sans); font-weight: 600; font-size: 9.5px; letter-spacing: .16em; text-transform: uppercase; }
@@ -452,8 +405,7 @@ html:not(.js) .tools, html:not(.js) .jump { display: none; }
 .f-cover .ttl, .mcover .ttl { text-wrap: balance; max-width: 100%; }
 .f-cover .au, .mcover .au { font-size: .95em; opacity: .85; line-height: 1.15; }
 .cf-serif .ttl { font-family: var(--display); font-size: 2.45em; overflow-wrap: anywhere; line-height: .98; letter-spacing: -.01em; }
-.cf-serif.cv-frame .ttl { font-style: italic; }
-.cf-serif .au { font-family: var(--display); font-style: italic; font-size: 1.3em; }
+.cf-serif .au { font-family: var(--display); font-size: 1.3em; }
 .cf-mono .ttl { font-family: var(--mono); font-weight: 700; font-size: 1.55em; line-height: 1.15; }
 .cf-mono .au { font-family: var(--mono); }
 .cf-grot .ttl { font-family: var(--sans); font-weight: 600; font-size: 1.75em; line-height: 1.02; text-transform: uppercase; letter-spacing: -.01em; }
@@ -560,7 +512,6 @@ html:not(.js) .tools, html:not(.js) .jump { display: none; }
   font-family: var(--mono); font-size: 12.5px; font-weight: 700; color: #fffaf2; background: var(--terra);
   border: none; border-radius: 999px; padding: 7px 16px; cursor: pointer; transition: transform 120ms ease, background 150ms ease;
 }
-@media (prefers-color-scheme: dark) { .pin { color: #2b211a; } }
 .pin:hover { filter: brightness(1.06); }
 .pin:active { transform: scale(.96); }
 .fine { font-family: var(--mono); font-size: 10.5px; color: var(--muted); margin: 8px 4px 0; }
@@ -632,3 +583,32 @@ html:not(.js) .tools, html:not(.js) .jump { display: none; }
   transform-origin: left; animation: yr-arrive 1.5s cubic-bezier(.3,.7,.3,1) both; }
 @keyframes yr-arrive { 0% { transform: scaleX(0); opacity: 1; } 35% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .yr.arrived::after { animation: none; display: none; } }
+
+/* the wide page (velvet.css): bigger books on wide screens (scaleFactor in books.js), larger type around them */
+.page-books main { padding-bottom: 60px; }
+.page-books .page-head { padding-bottom: 28px; }
+.subtitle { font-size: 14.5px; margin-bottom: 22px; }
+.seg { padding: 0; gap: 10px; background: none; box-shadow: none; flex-wrap: wrap; }
+.seg button, .page-books .legend, .jump { font-size: 14px; }
+.seg button { min-height: 46px; padding: 0 20px; align-items: center; border: 2px dashed var(--terra); border-radius: 0; color: var(--ink); }
+.seg button .n { font-size: inherit; opacity: 1; }
+.seg button:hover { color: var(--terra); }
+.seg button[aria-pressed="true"] { background: var(--terra); color: #2c1a14; box-shadow: none; }
+.seg button[aria-pressed="true"] .star { color: inherit; }
+.jump { align-items: baseline; } .jump a { padding: 11px 0; } .jump .n { opacity: 1; color: var(--terra); }
+.year { margin-top: 60px; }
+.year-head { flex-wrap: wrap; gap: 0 20px; margin-bottom: 8px; }
+.yr, .yr.words { font-size: 60px; } .yr.words { font-size: 44px; }
+.ym, .cardlink, .sortnote { font-size: 14px; }
+.sortnote { color: var(--terra); }
+.fold { justify-content: flex-start; margin-top: 18px; }
+.fold button { background: none; box-shadow: none; border-radius: 0; padding: 10px 0 7px; font-size: 14.5px; color: var(--terra); border-bottom: 2px dashed var(--terra); }
+.fold button:hover { transform: none; box-shadow: none; color: var(--ink); }
+.fold .n { color: inherit; }
+@media (min-width: 1100px) {
+  .row { height: 255px; }
+  .sf-serif .st { font-size: 17.5px; } .sf-serif .sa { font-size: 13.5px; }
+  .sf-mono .st { font-size: 12.5px; } .sf-mono .sa { font-size: 10.5px; }
+  .sf-grot .st { font-size: 12px; } .sf-grot .sa { font-size: 10px; }
+}
+@media (max-width: 480px) { .yr { font-size: 46px; } .yr.words { font-size: 36px; } }

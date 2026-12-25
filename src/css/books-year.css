@@ -3,7 +3,7 @@
 .crumb { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); margin: 0; }
 .crumb a { color: var(--muted); }
 .yh { font-size: clamp(4rem, 12vw, 6.5rem); line-height: 0.9; margin: 0.5rem 0 1.25rem; }
-.yh em { color: var(--terra); font-size: 0.45em; margin-left: 0.1rem; }
+.yh em { font-style: normal; color: var(--terra); font-size: 0.45em; margin-left: 0.1rem; }
 .sub { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); margin-top: -0.5rem; }
 
 /* the index card */

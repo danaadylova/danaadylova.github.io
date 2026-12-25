@@ -144,6 +144,8 @@ export default function (eleventyConfig) {
     for (const p of posts || []) for (const t of topicsOf(p.data)) n.set(t, (n.get(t) || 0) + 1);
     return [...n].sort((a, b) => a[0].localeCompare(b[0])).map(([name, count]) => ({ name, count }));
   });
+  // "my bookshelf 📚" → "my bookshelf": on /projects the knitted swatch is the picture
+  eleventyConfig.addFilter("noEmoji", (t) => String(t || "").replace(/\p{Extended_Pictographic}\uFE0F?/gu, "").trim());
   eleventyConfig.addFilter("commas", (n) => Number(n || 0).toLocaleString("en-US"));
   eleventyConfig.addFilter("fixed", (n, d = 1) => Number(n || 0).toFixed(d));
   eleventyConfig.addFilter("max", (arr) => Math.max(...arr));
