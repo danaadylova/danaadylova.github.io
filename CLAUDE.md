@@ -34,7 +34,7 @@ See its `CLAUDE.md`.
 - Titles and headings are **IM Fell Double Pica** (`--serif`), body **Alegreya Sans**, UI **Space Mono**. No `## ` prefixes. Stars never sit behind words (`.sky`, `.band`, side gutters).
 - The site is dark by design, so there is no separate evening mode; `prefers-color-scheme` is ignored. The resume prints black on white, on one page (`@media print` in velvet.css).
 - **Home hero:** `src/img/theme/tapestry-{1200,2400}.webp` (a sleeping fox, golden yarn). In retro mode the typewriter takes its place.
-- **Cozy sounds** (`src/js/cozy.js`): hovering the main links or a book plays a soft pluck / papery thup; "cozy sounds: on/off" in every footer (`localStorage` `garden-cozy`, on by default; browsers stay silent until the first click). Separate from typing sounds.
+- **Cozy sounds** (`src/js/cozy.js`): the main links play a soft pluck on hover; books play a soft glassy pang (sine, no noise; Dana disliked the earlier papery thump), and a two-note one when opened; "cozy sounds: on/off" in every footer (`localStorage` `garden-cozy`, on by default; browsers stay silent until the first click). Separate from typing sounds.
 - **Projects page:** front matter `swatch` (a file in `src/img/theme/`, without extension) + `swatchAlt`; without one a plain knit tile shows.
 - **/now** (`src/now.md`, Liquid): keep the "as of Month Year" line current; the currently-reading book is filled in live from `books.reading`.
 - Resume skills (`.pill`) are terra outlines.
