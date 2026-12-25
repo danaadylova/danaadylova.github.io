@@ -6,6 +6,8 @@ materials: ["Python", "Ravelry API"]
 link: https://github.com/danaadylova/ravelry-gauge-matcher
 linkLabel: see the code ↗
 order: 4
+swatch: swatch-gauge
+swatchAlt: a knitted chart of a gauge swatch above a ruler
 ---
 Before [[unraveled-makes]] had a URL, it was a Python script that took a gauge and spat out pattern matches from the Ravelry API. No UI, no hosting, just a terminal and a lot of yarn-adjacent joy.
 

@@ -7,6 +7,8 @@ link: https://danaadylova.com/books/
 linkLabel: open /books →
 post: /blog/a-shelf-for-audiobooks/
 order: 2
+swatch: swatch-shelf
+swatchAlt: a knitted chart of books on a shelf
 ---
 Most of my reading happens through headphones now - while knitting, on walks, at night with the baby. Great for my wallet (since I use library to check out the audiobooks), not so great for my real bookshelves, which look nothing like my Goodreads account. So I built a digital one.
 

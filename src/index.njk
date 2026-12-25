@@ -2,39 +2,48 @@
 layout: base.njk
 title: home
 eleventyExcludeFromCollections: true
-retroSwitch: true
+pageClass: page-home
 extraFonts: https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap
 ---
 {%- set posts = collections.post | reverse -%}
 {%- set live = [] -%}{%- for p in collections.project -%}{%- if p.data.status == "live" -%}{%- set live = (live.push(p), live) -%}{%- endif -%}{%- endfor -%}
-<p class="intro">Hi, you’re visiting the personal website of Dana Adylova. I am a developer and crafter, living in the Bay Area. I like building small, useful things, usually related to <em>code</em> and <em>yarn</em>. This website is used as a creative outlet, a mix of personal projects, blog, and other random things I find interesting.</p>
+<section class="hero">
+  {#- retro mode swaps the tapestry for the typewriter (typewriter.js) -#}
+  <img class="tapestry" src="/img/theme/tapestry-2400.webp" srcset="/img/theme/tapestry-1200.webp 1200w, /img/theme/tapestry-2400.webp 2400w" sizes="(min-width: 1240px) 1144px, 92vw" width="2400" height="1170" fetchpriority="high" alt="A woven tapestry of a dark green forest at dusk: a fox asleep beside a ball of golden yarn, its thread winding up a tree, with a brook, a small lit tower and gold stars beyond.">
+  <div class="tw" data-tw aria-hidden="true"></div>
+  <h1 class="name">Dana Adylova</h1>
+</section>
 
-<div class="switches">
-  <button type="button" class="switch" role="switch" aria-checked="false" data-retro-switch>retro mode<span class="track" aria-hidden="true"><span class="knob"></span></span></button>
-  <button type="button" class="switch" role="switch" aria-checked="false" data-sound-switch>typing sounds<span class="track" aria-hidden="true"><span class="knob"></span></span></button>
-</div>
-<div class="tw" data-tw aria-hidden="true"></div>
-<div class="kb" data-kb aria-hidden="true"></div>
-<p class="typed-line"><span id="typed" data-typed data-text="~/dana $ ls -l">~/dana $ ls -l</span></p>
-<ul class="ls-long" aria-label="What's on this site">
-  <li><a href="/blog/">blog/</a><span class="what">notes on knitting, books and code</span><span class="info">{{ posts.length }} posts · latest {{ posts[0].date | dayMonth }}</span></li>
-  <li><a href="/projects/">projects/</a><span class="what">things I make</span><span class="info">{{ live.length }} live</span></li>
-  <li><a href="/books/">books/</a><span class="what">everything I've read, on a shelf</span><span class="info">{{ books.total }} books{% if books.reading.length %} · reading <i>{{ books.reading[0].title }}</i>{% endif %}</span></li>
-  <li><a href="/now/">now/</a><span class="what">what I'm up to these days</span><span class="info">{{ now_updated }}</span></li>
-  <li><a href="/resume/">resume/</a><span class="what">the work history</span><span class="info">one page, printable</span></li>
+<section class="welcome">
+  <div class="paper"><p class="intro">Hi, you’re visiting the personal website of Dana Adylova. I am a developer and crafter, living in the Bay Area. I like building small, useful things, usually related to <em>code</em> and <em>yarn</em>. This website is used as a creative outlet, a mix of personal projects, blog, and other random things I find interesting.</p></div>
+  <div class="listing">
+    <p class="typed-line"><span id="typed" data-typed data-text="~/dana $ ls -l">~/dana $ ls -l</span></p>
+    <ul class="ls-long" aria-label="What's on this site">
+  <li><span class="yarn yarn-blog" aria-hidden="true"></span><a href="/blog/">blog/</a><span class="what">notes on knitting, books and code</span><span class="info">{{ posts.length }} posts · latest {{ posts[0].date | dayMonth }}</span></li>
+  <li><span class="yarn yarn-projects" aria-hidden="true"></span><a href="/projects/">projects/</a><span class="what">things I make</span><span class="info">{{ live.length }} live</span></li>
+  <li><span class="yarn yarn-books" aria-hidden="true"></span><a href="/books/">books/</a><span class="what">everything I've read, on a shelf</span><span class="info">{{ books.total }} books{% if books.reading.length %} · reading <i>{{ books.reading[0].title }}</i>{% endif %}</span></li>
+  <li><span class="yarn yarn-now" aria-hidden="true"></span><a href="/now/">now/</a><span class="what">what I'm up to these days</span><span class="info">{{ now_updated }}</span></li>
+  <li><span class="yarn yarn-resume" aria-hidden="true"></span><a href="/resume/">resume/</a><span class="what">the work history</span><span class="info">one page, printable</span></li>
 </ul>
+  </div>
+</section>
+<div class="stars-8 band" aria-hidden="true"></div>
 
-<h2>recent notes</h2>
-<ul class="post-list">
+<section class="recent">
+  <div class="stars-4 band" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2>recent notes</h2>
+    <ul class="note-slips">
 {% for post in posts %}{% if loop.index <= 3 %}
-  <li><span class="date">{{ post.date | gdate }}</span> <a href="{{ post.url }}">{{ post.data.title }}</a>{% set mt = post.data | mainTopic %}{% if mt %}<span class="topic">{{ mt }}</span>{% endif %}</li>
+      <li class="paper"><p class="slip-meta"><span>{{ post.date | gdate }}</span><span class="topic">{{ post.data | mainTopic }}</span></p><a href="{{ post.url }}">{{ post.data.title }}</a></li>
 {% endif %}{% endfor %}
-</ul>
-<p class="more-link"><a class="wikilink" href="/blog/">all notes →</a></p>
+    </ul>
+    <p class="more-link"><a class="wikilink" href="/blog/">all notes →</a></p>
+  </div>
+</section>
 
 {%- set entries = [] -%}
 {%- for post in posts -%}{%- set entries = (entries.push({ title: post.data.title, url: post.url, text: post.content | excerpt(170) }), entries) -%}{%- endfor %}
 <script type="application/json" id="tw-entries">{{ entries | dump | replace("<", "\\u003c") | safe }}</script>
 <script src="/js/vendor/three.r128.min.js" defer></script>
-<script src="/js/keyboard.js?v={{ build.v }}" defer></script>
 <script src="/js/typewriter.js?v={{ build.v }}" defer></script>

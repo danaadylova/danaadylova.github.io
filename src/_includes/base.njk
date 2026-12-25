@@ -1,9 +1,12 @@
 <!DOCTYPE html>
-<html lang="en"{% if pageClass %} class="{{ pageClass }}"{% endif %}>
+{#- each section has its own velvet (src/css/velvet.css) -#}
+{%- set ground = "forest" -%}
+{%- if '/blog' in page.url %}{% set ground = "plum" %}{% elif '/projects' in page.url %}{% set ground = "rust" %}{% elif '/books' in page.url %}{% set ground = "ink" %}{% elif '/now' in page.url %}{% set ground = "sage" %}{% endif -%}
+<html lang="en" class="ground-{{ ground }}{% if pageClass %} {{ pageClass }}{% endif %}">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="color-scheme" content="light dark" />
+  <meta name="color-scheme" content="dark" />
   {% if page.url == "/" %}
   <title>Dana Adylova — developer &amp; crafter</title>
   {% else %}
@@ -14,9 +17,10 @@
   <link rel="alternate" type="application/atom+xml" title="dana adylova — notes" href="/feed.xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IM+Fell+English:ital@0;1&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&family=IM+Fell+Double+Pica&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
 {% if extraFonts %}  <link href="{{ extraFonts }}" rel="stylesheet" />
 {% endif %}  <link rel="stylesheet" href="/css/garden.css?v={{ build.v }}" />
+  <link rel="stylesheet" href="/css/velvet.css?v={{ build.v }}" />
 {% if extraCss %}  <link rel="stylesheet" href="{{ extraCss }}?v={{ build.v }}" />
 {% endif %}
   <script>document.documentElement.className += " js";</script>
@@ -42,13 +46,15 @@
       <a href="mailto:danaadylova@gmail.com">email</a> ·
       <a href="/feed.xml">rss</a>
     </span>
-{% if not retroSwitch %}    <span class="toggles">
+    <span class="toggles">
       <button id="retro-toggle" type="button" aria-pressed="false">retro mode: off</button> ·
-      <button id="sound-toggle" type="button" aria-label="Toggle typing sounds">typing sounds: off</button>
+      <button id="sound-toggle" type="button" aria-label="Toggle typing sounds">typing sounds: off</button> ·
+      <button id="cozy-toggle" type="button" aria-label="Toggle cozy hover sounds">cozy sounds: on</button>
     </span>
-{% endif %}
+
   </footer>
   <script src="/js/garden.js?v={{ build.v }}"></script>
+  <script src="/js/cozy.js?v={{ build.v }}" defer></script>
 {% if extraJs %}  <script src="{{ extraJs }}?v={{ build.v }}" defer></script>
 {% endif %}
 </body>

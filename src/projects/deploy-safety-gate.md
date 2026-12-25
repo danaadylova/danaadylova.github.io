@@ -5,7 +5,9 @@ status: on pause
 materials: ["Python", "Ollama", "XSTest", "StrongREJECT", "pytest"]
 link: https://github.com/danaadylova/deploy-safety-gate
 linkLabel: see the code ↗
-order: 0
+order: 3
+swatch: swatch-gate
+swatchAlt: a knitted chart of a garden gate
 ---
 The same AI model can act differently depending on how it's set up. Remove its chat formatting, give it the wrong formatting, or compress it, and its answers can change. At work I shipped changes to big systems with staged rollouts and checks. I wanted the same thing for AI models: <mark>a check you run before release</mark> that tells you if a change made the model less safe.
 

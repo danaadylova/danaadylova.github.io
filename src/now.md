@@ -2,6 +2,7 @@
 layout: note.njk
 title: now
 permalink: /now/
+pageClass: page-now
 ---
 What I'm up to, as of December 2026:
 

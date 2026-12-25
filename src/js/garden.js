@@ -171,7 +171,8 @@
 
   // The home page keyboard (keyboard.js) presses a key for every character of the prompt.
   // It loads after this file, so the prompt waits for it (or gives up after 2.5 s).
-  var kb = document.querySelector("[data-kb]") ? "waiting" : "none";
+  // In retro mode the typewriter types it instead and announces itself the same way.
+  var kb = document.querySelector("[data-kb]") || (root.classList.contains("retro") && document.querySelector("[data-tw]")) ? "waiting" : "none";
   var kbQueued = null;
   function kbSettled(state) {
     if (kb !== "waiting") return;
@@ -194,6 +195,7 @@
     if (isPrompt) promptBusy = true;
     var base = isPrompt ? 85 : 45;
     var jitter = isPrompt ? 95 : 40;
+    if (!isPrompt) el.style.minHeight = el.offsetHeight + "px";   // long titles keep their room while they type
     el.textContent = "";
     el.classList.add("typing");
     var i = 0;

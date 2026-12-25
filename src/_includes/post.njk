@@ -6,6 +6,7 @@ layout: base.njk
 <article class="note">
   <p class="note-meta">{{ page.date | gdate }} · {{ content | readTime }} min read{% for t in (topics or topic) | topics %}{% if loop.first %} · {% endif %}<a class="topic" href="/blog/?tag={{ t | tagSlug }}">{{ t }}</a>{% endfor %}</p>
   <h1 data-typed>{{ title }}</h1>
+  <div class="paper sheet">
   {{ content | safe }}
   {% if backlinks and backlinks.length %}
   <p class="backlinks">backlinks:
@@ -14,6 +15,7 @@ layout: base.njk
     {%- endfor %}
   </p>
   {% endif %}
+  </div>
   <nav class="post-nav" aria-label="More notes">
     <div>{% if older %}<span class="dir">← older</span><a href="{{ older.url }}">{{ older.data.title }}</a>{% endif %}</div>
     <div class="newer">{% if newer %}<span class="dir">newer →</span><a href="{{ newer.url }}">{{ newer.data.title }}</a>{% endif %}</div>

@@ -2,6 +2,7 @@
 layout: base.njk
 ---
 <article class="note">
+  {% if pageClass == "page-now" %}<div class="stars-4 sky" aria-hidden="true"></div>{% endif %}
   {% if icon %}
   <header class="note-head">
     <picture class="app-icon">
@@ -13,6 +14,7 @@ layout: base.njk
   {% else %}
   <h1 data-typed>{{ title }}</h1>
   {% endif %}
+  <div class="paper sheet">
   {% if status or materials or link %}
   <div class="card meta-card">
     <table class="meta-table">
@@ -30,4 +32,5 @@ layout: base.njk
     {%- endfor %}
   </p>
   {% endif %}
+  </div>
 </article>

@@ -6,6 +6,8 @@ materials: ["Flutter", "Dart", "Ravelry API", "SQLite", "AI help"]
 link: https://apps.apple.com/us/app/purlnote-knitting-notebook/id6830866177
 linkLabel: get it on the App Store ↗
 order: -1
+swatch: swatch-purlnote
+swatchAlt: a knitted chart of an open book with a red ribbon
 icon: /img/projects/purlnote
 iconAlt: "purlnote app icon: a marigold p on plum"
 ---

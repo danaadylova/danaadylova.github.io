@@ -42,7 +42,7 @@
   function approvedCount(b) { return b.noteCount || 0; }
   // Goodreads allows half stars (2026): 3.5 → ★★★½☆
   function stars(r) { var f = Math.floor(r), h = r - f >= 0.5 ? 1 : 0; return "★★★★★".slice(0, f) + (h ? "½" : "") + "☆☆☆☆☆".slice(0, 5 - f - h); }
-  function scaleFactor() { return window.innerWidth < 480 ? .86 : 1; }
+  function scaleFactor() { var w = window.innerWidth; return w < 480 ? .86 : w >= 1100 ? 1.25 : 1; }   // with .row's height in books.css
   function yarnBall(name) {
     var c = PALETTE[hash(name) % PALETTE.length], d = textFor(c) === "#2b211a" ? "rgba(43,33,26,.42)" : "rgba(251,250,244,.5)";
     return '<svg class="avatar" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="' + c + '"/>' +
@@ -67,9 +67,11 @@
       (cnt ? '<span class="slip" aria-hidden="true"></span>' : "") + '</button>';
   }
 
-  var FOLD_ROWS = 2, expanded = {}, filterMode = "all";
+  function foldRows() { return window.innerWidth >= 1100 ? 1 : 2; }   // a wide shelf holds about twice as many books
+  var FOLD_ROWS = foldRows(), expanded = {}, filterMode = "all";
   function renderShelves() {
     var k = scaleFactor();
+    FOLD_ROWS = foldRows();
     var pad = window.innerWidth < 480 ? 20 : 36;
     var avail = Math.max(220, shelvesEl.clientWidth - pad);
     var html = "";
