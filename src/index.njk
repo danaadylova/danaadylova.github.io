@@ -9,7 +9,10 @@ extraFonts: https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&
 {%- set live = [] -%}{%- for p in collections.project -%}{%- if p.data.status == "live" -%}{%- set live = (live.push(p), live) -%}{%- endif -%}{%- endfor -%}
 <section class="hero">
   {#- retro mode swaps the tapestry for the typewriter (typewriter.js) -#}
-  <img class="tapestry" src="/img/theme/tapestry-2400.webp" srcset="/img/theme/tapestry-1200.webp 1200w, /img/theme/tapestry-2400.webp 2400w" sizes="(min-width: 1240px) 1144px, 92vw" width="2400" height="1170" fetchpriority="high" alt="A woven tapestry of a dark green forest at dusk: a fox asleep beside a ball of golden yarn, its thread winding up a tree, with a brook, a small lit tower and gold stars beyond.">
+  {#- tapestry.js weaves the painting live over this still picture -#}
+  <div class="tapestry-frame" data-tapestry data-paint="/img/theme/painting-2400.webp" data-paint-small="/img/theme/painting-1200.webp" data-map1="/img/theme/tapestry-map1.webp" data-map2="/img/theme/tapestry-map2.webp">
+    <img class="tapestry" src="/img/theme/tapestry-2400.webp" srcset="/img/theme/tapestry-1200.webp 1200w, /img/theme/tapestry-2400.webp 2400w" sizes="(min-width: 1240px) 1144px, 92vw" width="2400" height="1170" fetchpriority="high" alt="A woven tapestry of a moonlit forest: a fox asleep beside a stack of books and a ball of golden yarn, its thread winding up a tree where an owl sits, with a brook, a deer, a field of small flowers and a lit tower beyond.">
+  </div>
   <div class="tw" data-tw aria-hidden="true"></div>
   <h1 class="name">Dana Adylova</h1>
 </section>
@@ -47,3 +50,4 @@ extraFonts: https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&
 <script type="application/json" id="tw-entries">{{ entries | dump | replace("<", "\\u003c") | safe }}</script>
 <script src="/js/vendor/three.r128.min.js" defer></script>
 <script src="/js/typewriter.js?v={{ build.v }}" defer></script>
+<script src="/js/tapestry.js?v={{ build.v }}" defer></script>

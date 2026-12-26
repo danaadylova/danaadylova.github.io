@@ -49,7 +49,8 @@
     <span class="toggles">
       <button id="retro-toggle" type="button" aria-pressed="false">retro mode: off</button> ·
       <button id="sound-toggle" type="button" aria-label="Toggle typing sounds">typing sounds: off</button> ·
-      <button id="cozy-toggle" type="button" aria-label="Toggle cozy hover sounds">cozy sounds: on</button>
+      <button id="cozy-toggle" type="button" aria-label="Toggle cozy hover sounds">cozy sounds: on</button>{% if page.url == "/" %} ·
+      <button id="tapestry-toggle" type="button">tapestry: moving</button>{% endif %}
     </span>
 
   </footer>
