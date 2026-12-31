@@ -1,0 +1,1 @@
+window.CHOICES={"mendocino-berkeley-2025": {"cover": "mendocino-berkeley-2025-a3e2eff800.webp", "spot": [0.54, 0.527]}, "san-diego-2025": {"cover": "san-diego-2025-7959a59338.webp", "spot": [0.5, 0.5]}, "september-2023": {"cover": "september-2023-58eb1df033.webp", "spot": [0.663, 0.467]}};
