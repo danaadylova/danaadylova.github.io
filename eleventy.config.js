@@ -76,11 +76,11 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("gdate", (d) => {
     const x = new Date(d);
     const mon = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][x.getUTCMonth()];
-    return `${String(x.getUTCDate()).padStart(2, "0")} ${mon} ${x.getUTCFullYear()}`;
+    return `${x.getUTCDate()} ${mon} ${x.getUTCFullYear()}`;
   });
   eleventyConfig.addFilter("dayMonth", (d) => {
     const x = new Date(d);
-    return `${String(x.getUTCDate()).padStart(2, "0")} ${["jan","feb","mar","apr","may","jun","jul","aug","sep","oct","nov","dec"][x.getUTCMonth()]}`;
+    return `${x.getUTCDate()} ${["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][x.getUTCMonth()]}`;
   });
   // {% favorite "id id id" %}markdown{% endfavorite %}: a favourite book or series in a post, with a fan of its
   // covers from the /books shelf (each links to that book on /books). Ids are Goodreads ids; undated books (not on the
@@ -159,7 +159,11 @@ export default function (eleventyConfig) {
   });
   // First sentence or two of a post, without sidenotes or markup, for the blog list
   eleventyConfig.addFilter("excerpt", (html, max = 150) => {
-    const text = String(html || "").replace(/<span class="sidenote">(?:<span[^>]*>[^<]*<\/span>|[^<])*<\/span>/g, "")
+    // Stop at the first heading, list or favourite when the opening paragraphs are long enough by themselves;
+    // otherwise a title or list item would run into the next sentence.
+    const intro = String(html || "").split(/<(?:h[1-6]|ul|ol)\b|<div class="favorite"/)[0];
+    const words = (h) => h.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    const text = (words(intro).length >= 60 ? intro : String(html || "")).replace(/<span class="sidenote">(?:<span[^>]*>[^<]*<\/span>|[^<])*<\/span>/g, "")
       .replace(/<sup[\s\S]*?<\/sup>/g, "").replace(/<figure[\s\S]*?<\/figure>/g, "")
       .replace(/<[^>]+>/g, " ").replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (m, a, b) => (b || a).replace(/-/g, " "))
       .replace(/&#39;/g, "’").replace(/\s+/g, " ").trim();

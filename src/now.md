@@ -8,7 +8,7 @@ What I'm up to, as of December 2026:
 
 ## work
 
-- Starting at Google as a software engineer on the BigQuery team (December 2026).
+- Working at Google as a software engineer on the BigQuery team, since December 2026.
 - [[purlnote|purlnote]], my knitting pattern reader, is out on the App Store for iPhone and iPad.
 - My [[deploy-safety-gate|safety check for AI models]] is on pause for now.
 

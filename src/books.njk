@@ -11,7 +11,7 @@ extraFonts: https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swa
 ---
 {#- Shelf UI: src/js/books.js renders #shelves from #books-data. Design: docs/prd-books.md §6.0. -#}
 <header class="page-head"><div class="stars-4 sky" aria-hidden="true"></div><h1 data-typed>books</h1></header>
-<p class="subtitle">{{ books.total }} books · updated {{ books.fetchedAt | gdate | lower }} · via goodreads</p>
+<p class="subtitle">{{ books.total }} books · updated {{ books.fetchedAt | gdate }} · via goodreads</p>
 
 <div class="tools">
   <div class="seg" role="group" aria-label="Show" id="filters">

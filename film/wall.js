@@ -26,6 +26,7 @@ const LOCK='<span class="lock"><svg viewBox="0 0 48 56" aria-hidden="true"><path
 let open=null,hover=-1,edit=false,s=0,canEdit=false,mayEdit=['file:','http:'].includes(location.protocol);
 const sum=el('span',{className:'b'}),cover=el('button',{className:'cover stock',onclick:()=>set(null)},el('span',{className:'a wide',textContent:'My film'}),sum);
 cover.setAttribute('aria-label','My film, all folders');wall.append(cover);
+const home=el('a',{className:'home',href:'https://danaadylova.com/',draggable:false,textContent:'\u2190 ~/dana'});home.setAttribute('aria-label','Back to danaadylova.com');wall.append(home);
 const S=F.map((f,i)=>{
   const im=el('img',{alt:'',draggable:false}),peek=el('div',{className:'peek'},im,el('span',{className:'hint',textContent:'Tap again to open'}));if(f.locked)peek.insertAdjacentHTML('beforeend',LOCK);
   const edge=el('button',{className:'edge'},peek,el('div',{className:'card stock'},el('span',{className:'nm',textContent:f.name}),el('span',{className:'dt',textContent:f.date}),el('div',{className:'tab stock'},el('span',{textContent:f.name}))));

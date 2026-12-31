@@ -1,8 +1,8 @@
 ---
-title: my bookshelf 📚
+title: my bookshelf
 summary: Every book I've read (or listened to), a shelf for each year. Hover to make one hop, click to pull it out.
 status: live
-materials: ["Eleventy", "Goodreads RSS", "vanilla JS", "FastAPI"]
+materials: ["Eleventy", "Goodreads", "vanilla JS", "FastAPI"]
 link: https://danaadylova.com/books/
 linkLabel: open /books →
 post: /blog/a-shelf-for-audiobooks/

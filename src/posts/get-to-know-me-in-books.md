@@ -32,13 +32,13 @@ These are some of my most favorite series and books - some of them I reread ever
 {% endfavorite %}
 
 {% favorite "39988431 52166786 60133986" %}
-**The Daevabad Trilogy: *The Kingdom of Copper*, *The Empire of Gold* and *The River of Silver*, S.A. Chakraborty**
+**The Daevabad Trilogy, S.A. Chakraborty**
 
 - This was heartbreakingly beautiful
 {% endfavorite %}
 
 {% favorite "43587154 41716919 51057191" %}
-**Jade War trilogy, Fonda Lee**
+**The Green Bone Saga, Fonda Lee**
 
 - Martial arts movies and godfather - amazing combo.
 {% endfavorite %}

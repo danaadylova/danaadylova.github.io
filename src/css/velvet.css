@@ -172,6 +172,18 @@ html.retro .name { margin-top: 0; text-shadow: none; font-size: clamp(3rem, 8vw,
 .swatch h2 a { color: var(--ink); text-decoration: none; }
 .swatch h2 a:hover { color: var(--terra); }
 .swatch > p:not(.swatch-status) { margin: 8px 0 12px; text-wrap: pretty; }
+/* paused and retired projects: the swatch small beside the words */
+.swatches:has(+ .resting-head) { padding-bottom: 72px; }
+.resting-head { margin: 0 0 28px; font-size: 1.9rem; color: var(--muted); }
+.swatches.resting { grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); gap: 40px 44px; }
+.resting .swatch { display: grid; grid-template-columns: 148px minmax(0, 1fr); column-gap: 24px; align-content: start; }
+.resting .swatch-img { grid-row: 1 / span 4; }
+.resting .swatch > :not(.swatch-img) { grid-column: 2; }
+.resting .swatch-status { margin-top: 0; }
+.resting .swatch h3 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 1.7rem; line-height: 1.15; }
+.resting .swatch h3 a { color: var(--ink); text-decoration: none; border: 0; } .resting .swatch h3 a:hover { color: var(--terra); }
+.resting .swatch > p:not(.swatch-status) { margin: 4px 0 4px; }
+@media (max-width: 480px) { .resting .swatch { grid-template-columns: 96px minmax(0, 1fr); column-gap: 16px; } }
 .project-links { margin-top: auto; gap: 4px 22px; font-size: 0.875rem; }
 .project-links a { padding: 11px 0 7px; color: var(--ink); border-bottom-color: rgba(239, 226, 196, .5); }
 .project-links a.gold { color: var(--terra); border-bottom-color: var(--terra); }
@@ -234,3 +246,7 @@ html.retro .name { margin-top: 0; text-shadow: none; font-size: clamp(3rem, 8vw,
   .job { margin-bottom: 5pt; break-inside: avoid; } .job p, .edu p, .rail-text { margin-bottom: 1pt; } .job ul { margin: 1pt 0 0; } .job li { margin-bottom: 0; }
   .job-head .dates { font-size: 8pt; } .pills { gap: 3pt; margin-bottom: 4pt; } .pill { font-size: 7.5pt; padding: 0 5pt; }
 }
+
+/* small links: a comfortable area to tap */
+.post-meta a.topic, .note-meta a.topic { display: inline-block; padding: 6px 4px; margin-block: -6px; margin-left: -4px; }
+.blog-signin .linkish, #signinOpen { padding: 10px 6px; margin: -10px -6px; font-size: 0.84rem; }

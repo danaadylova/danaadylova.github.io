@@ -1,5 +1,5 @@
 ---
-title: unraveled makes 🧶
+title: unraveled makes
 summary: Find knitting patterns that match your gauge, sorted by what knitters actually love.
 status: live
 materials: ["FastAPI", "Ravelry API", "Railway"]

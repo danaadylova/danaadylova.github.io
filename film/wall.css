@@ -41,7 +41,8 @@ body{background:#1b1a16;height:100dvh;overflow:hidden}
 .cover{position:absolute;left:0;top:0;height:100%;width:128px;z-index:500;--c:#85836f;--t:#17150f;text-align:left;box-shadow:5px 0 14px #0007;overflow:hidden}
 .cover span{position:absolute;writing-mode:vertical-rl;white-space:nowrap}
 .cover .a{top:26px;left:22px;font-size:clamp(50px,9.6vh,88px)}
-.cover .b{bottom:26px;left:30px;font-size:16px;font-weight:500}
+.cover .b{bottom:76px;left:30px;font-size:16px;font-weight:500}
+.home{position:absolute;z-index:501;left:12px;bottom:14px;padding:12px 10px;color:#17150f;font-size:16px;font-weight:600;text-decoration:none;white-space:nowrap}.home:hover{text-decoration:underline;text-underline-offset:4px}.has .home{display:none}
 .fold{position:absolute;left:0;top:0;height:100%;will-change:transform,width}
 .edge{position:absolute;inset:0;width:100%;display:block;text-align:left;overflow:hidden}
 .card{position:absolute;z-index:2;left:0;top:0;bottom:0;width:58px;box-shadow:5px 0 14px #0007,inset 1px 0 0 #fff4,inset -1px 0 0 #0003;transition:width .3s}
@@ -123,7 +124,7 @@ dialog.note{max-width:460px;border:0;border-radius:12px;padding:26px;background:
 .room{margin:10px 6px 0}.bar{gap:10px;padding:10px 8px 14px}.bar button{padding:4px 13px}
 body{height:auto;overflow:auto}
 .wall{display:flex;flex-direction:column;min-height:100dvh;height:auto;overflow:visible;touch-action:auto}
-.cover{position:relative;flex:0 0 136px;width:auto!important;height:auto;box-shadow:none;z-index:0}.cover span{writing-mode:horizontal-tb}.cover .a{font-size:34px;top:20px;left:20px}.cover .b{left:20px;bottom:54px}
+.cover{position:relative;flex:0 0 136px;width:auto!important;height:auto;box-shadow:none;z-index:0}.cover span{writing-mode:horizontal-tb}.cover .a{font-size:34px;top:20px;left:20px}.cover .b{left:20px;bottom:54px}.home{left:auto;right:10px;top:16px;bottom:auto}
 .fold{position:relative;flex:1 0 var(--fh,196px);transition:flex-basis .38s cubic-bezier(.2,.7,.2,1);width:auto!important;transform:none!important;height:auto}
 .card,.has .card{right:0;bottom:auto;width:auto;height:36px;box-shadow:0 5px 12px #0007,inset 0 1px 0 #fff4,inset 0 -1px 0 #0003}
 .card>span,.has .card>span{writing-mode:horizontal-tb;line-height:36px;width:auto;left:20px;top:0;bottom:auto}
